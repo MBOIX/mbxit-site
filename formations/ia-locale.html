@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formation IA locale : exécuter un LLM sur ses machines</title>
+<meta name="description" content="Une journée pour faire tourner des modèles ouverts chez soi : matériel, Ollama, MLX, Strata, Qwen, Mistral, agents de code et souveraineté des données.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://mbxit.fr/formations/ia-locale.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Mickaël Boixiere, MBXIT">
+<meta property="og:title" content="Formation IA locale : exécuter un LLM sur ses machines">
+<meta property="og:description" content="Une journée pour faire tourner des modèles ouverts chez soi : matériel, Ollama, MLX, Strata, Qwen, Mistral, agents de code et souveraineté des données.">
+<meta property="og:url" content="https://mbxit.fr/formations/ia-locale.html">
+<meta property="og:image" content="https://mbxit.fr/assets/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mickaël Boixiere, formations IA en entreprise">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f1f4f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#28353b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/mbxit-site/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/mbxit-site/assets/icone-180.png">
+<link rel="preload" href="/mbxit-site/assets/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/mbxit-site/assets/fonts/sofia-sans-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/mbxit-site/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "IA locale : faire tourner ses modèles sur ses propres machines", "description": "Une journée pour faire tourner des modèles ouverts chez soi : matériel, Ollama, MLX, Strata, Qwen, Mistral, agents de code et souveraineté des données.", "url": "https://mbxit.fr/formations/ia-locale.html", "inLanguage": "fr", "provider": {"@type": "ProfessionalService", "@id": "https://mbxit.fr/#prestataire", "name": "Mickaël Boixiere, MBXIT", "url": "https://mbxit.fr/"}, "teaches": ["Dimensionner le matériel nécessaire à un modèle : mémoire, bande passante, quantification, débit attendu.", "Installer un runtime et servir un modèle en local par une API.", "Choisir un modèle à poids ouverts selon la tâche, la machine et la licence.", "Relier un agent de code à un modèle local et en reconnaître les limites.", "Comparer les options d'hébergement (API cloud, cloud européen, sur site) sous l'angle de la souveraineté des données."], "offers": {"@type": "Offer", "category": "Intra-entreprise", "price": 550, "priceCurrency": "EUR"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Onsite", "courseWorkload": "PT7H"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mbxit.fr/"}, {"@type": "ListItem", "position": 2, "name": "Formations", "item": "https://mbxit.fr/formations/"}, {"@type": "ListItem", "position": 3, "name": "IA locale", "item": "https://mbxit.fr/formations/ia-locale.html"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="marque" href="/mbxit-site/">
+      <img class="marque__logo" src="/mbxit-site/assets/logo.svg" alt="MBXIT" width="153" height="36">
+      <span class="marque__nom">Mickaël Boixiere</span>
+    </a>
+    <nav class="entete__menu" aria-label="Navigation principale">
+      <ul class="menu"><li><a href="/mbxit-site/formations/" aria-current="page">Formations</a></li><li><a href="/mbxit-site/#tarifs">Tarifs</a></li><li><a href="/mbxit-site/a-propos.html">À propos</a></li></ul>
+    </nav>
+    <a class="bouton bouton--compact entete__appel" href="/mbxit-site/contact.html">Réserver un appel</a>
+  </div>
+</header>
+<main id="contenu">
+<article>
+<div class="conteneur page">
+  <nav class="fil-ariane" aria-label="Fil d’Ariane"><ol><li><a href="/mbxit-site/">Accueil</a></li><li><a href="/mbxit-site/formations/">Formations</a></li><li aria-current="page">IA locale</li></ol></nav>
+  <h1>IA locale : faire tourner ses modèles sur ses propres machines</h1>
+  <p class="chapeau">La souveraineté numérique commence sur vos propres machines. En une journée, vos équipes choisissent le matériel, installent un modèle ouvert et le mettent au travail, sans confier leurs données à un modèle hébergé.</p>
+  <figure class="planche">
+  <div class="planche__dessin planche__paysage"><svg class="schema" viewBox="0 0 970 330" role="img" aria-labelledby="schema-formation-titre schema-formation-description" xmlns="http://www.w3.org/2000/svg"><title id="schema-formation-titre">Un agent de code relié à un modèle local</title><desc id="schema-formation-description">Votre équipe confie une tâche à un agent de code. L’agent lit et écrit vos fichiers, et interroge un runtime par une API locale. Le runtime charge un modèle à poids ouverts et s’appuie sur la mémoire et le processeur graphique de la machine. Le modèle s’exécute sur vos machines.</desc><g class="perimetre" style="--rang:0"><rect class="perimetre__trait" x="208" y="16" width="752" height="300"/><text class="perimetre__etiquette" x="222" y="304">Vos machines</text></g><g class="noeud noeud--acteur" style="--rang:1"><rect class="forme" x="10" y="46" width="150" height="72" rx="36"/><text class="noeud__texte" x="85" y="87" text-anchor="middle">Votre équipe</text></g><g class="noeud noeud--bloc" style="--rang:2"><rect class="forme" x="235" y="46" width="180" height="72"/><text class="noeud__texte" x="325" y="77.5" text-anchor="middle">Agent de code</text><text class="noeud__texte" x="325" y="96.5" text-anchor="middle">OpenCode, Kilo Code</text></g><g class="noeud noeud--bloc" style="--rang:3"><rect class="forme" x="500" y="46" width="180" height="72"/><text class="noeud__texte" x="590" y="77.5" text-anchor="middle">Runtime</text><text class="noeud__texte" x="590" y="96.5" text-anchor="middle">Ollama, MLX, Strata</text></g><g class="noeud noeud--bloc" style="--rang:4"><rect class="forme" x="756" y="46" width="180" height="72"/><text class="noeud__texte" x="846" y="77.5" text-anchor="middle">Modèle ouvert</text><text class="noeud__texte" x="846" y="96.5" text-anchor="middle">Qwen, Mistral</text></g><g class="noeud noeud--stockage" style="--rang:5"><path class="forme" d="M235,205 v60 a90,9 0 0 0 180,0 v-60 a90,9 0 0 0 -180,0 a90,9 0 0 0 180,0"/><text class="noeud__texte" x="325" y="245" text-anchor="middle">Vos fichiers</text></g><g class="noeud noeud--bloc" style="--rang:6"><rect class="forme" x="500" y="196" width="180" height="78"/><text class="noeud__texte" x="590" y="230.5" text-anchor="middle">Matériel</text><text class="noeud__texte" x="590" y="249.5" text-anchor="middle">mémoire, GPU</text></g><g class="lien" style="--rang:7"><path class="lien__trait" d="M160,82 L235,82" pathLength="1"/><polygon class="lien__pointe" points="235,82 226,77.5 226,86.5"/></g><g class="lien" style="--rang:8"><path class="lien__trait" d="M415,82 L500,82" pathLength="1"/><polygon class="lien__pointe" points="500,82 491,77.5 491,86.5"/><text class="lien__etiquette" x="457.5" y="74" text-anchor="middle">API locale</text></g><g class="lien" style="--rang:9"><path class="lien__trait" d="M680,82 L756,82" pathLength="1"/><polygon class="lien__pointe" points="756,82 747,77.5 747,86.5"/><text class="lien__etiquette" x="718" y="74" text-anchor="middle">charge</text></g><g class="lien" style="--rang:10"><path class="lien__trait" d="M325,118 L325,196" pathLength="1"/><polygon class="lien__pointe" points="325,196 320.5,187 329.5,187"/><text class="lien__etiquette" x="334" y="162">lit et écrit</text></g><g class="lien" style="--rang:11"><path class="lien__trait" d="M590,118 L590,196" pathLength="1"/><polygon class="lien__pointe" points="590,196 585.5,187 594.5,187"/><text class="lien__etiquette" x="599" y="162">utilise</text></g></svg></div>
+  <div class="planche__dessin planche__portrait"><ol class="schema-liste"><li class="schema-liste__etape schema-liste__etape--acteur">Votre équipe</li><li class="schema-liste__etape schema-liste__etape--bloc">Agent de code<span>OpenCode, Kilo Code</span></li><li class="schema-liste__etape schema-liste__etape--bloc">Runtime<span>Ollama, MLX, Strata</span></li><li class="schema-liste__etape schema-liste__etape--bloc">Modèle ouvert<span>Qwen, Mistral</span></li></ol><ol class="schema-liste"><li class="schema-liste__etape schema-liste__etape--stockage">Vos fichiers</li><li class="schema-liste__etape schema-liste__etape--bloc">Matériel<span>mémoire, GPU</span></li></ol></div>
+  <figcaption class="planche__legende">Votre équipe confie une tâche à un agent de code. L’agent lit et écrit vos fichiers, et interroge un runtime par une API locale. Le runtime charge un modèle à poids ouverts et s’appuie sur la mémoire et le processeur graphique de la machine. Le modèle s’exécute sur vos machines.</figcaption>
+</figure>
+<div class="cartouche">
+  <dl class="cartouche__fiche"><div><dt>Public</dt><dd>Développeurs, architectes, administrateurs système, DSI, RSSI</dd></div><div><dt>Prérequis</dt><dd>Être à l’aise avec un terminal. Pratique régulière d’un assistant IA</dd></div><div><dt>Durée</dt><dd>1 jour (7 h)</dd></div><div><dt>Effectif</dt><dd>3 à 6 participants</dd></div><div><dt>Outils</dt><dd>Runtime et agent de code choisis lors du cadrage, selon le matériel disponible</dd></div></dl>
+  <div class="cartouche__prix">
+    <p class="cartouche__montant">550 € HT</p>
+    <p>par participant, pour la journée</p>
+    <p>Plafonné à <strong>2 100 € HT</strong> par groupe : c’est le prix à partir de quatre participants. Trois participants facturés au minimum, soit 1 650 € HT.</p>
+    <p class="cartouche__note">TVA de 20 % en sus. Frais de déplacement en sus au-delà de Caen.</p>
+    <p><a class="bouton" href="/mbxit-site/contact.html?formation=ia-locale">Demander un devis</a></p>
+  </div>
+</div>
+</div>
+<section class="rubrique conteneur" id="objectifs">
+  <div class="rubrique__titre"><h2>Objectifs pédagogiques</h2><p>À l’issue de la formation, le participant est capable de :</p></div>
+  <div class="rubrique__contenu"><ol class="objectifs"><li>Dimensionner le matériel nécessaire à un modèle : mémoire, bande passante, quantification, débit attendu.</li><li>Installer un runtime et servir un modèle en local par une API.</li><li>Choisir un modèle à poids ouverts selon la tâche, la machine et la licence.</li><li>Relier un agent de code à un modèle local et en reconnaître les limites.</li><li>Comparer les options d’hébergement (API cloud, cloud européen, sur site) sous l’angle de la souveraineté des données.</li></ol></div>
+</section>
+<section class="rubrique conteneur" id="programme">
+  <div class="rubrique__titre"><h2>Programme</h2></div>
+  <div class="rubrique__contenu"><div class="programme" style="--colonnes:4">
+  <p class="cote"><span>1 jour, 7 heures, dont 60 à 70 % de pratique</span></p>
+  <ol class="programme__etapes"><li><p class="programme__moment">Matin</p><h3>Choisir la machine</h3><p>Pourquoi exécuter un modèle chez soi, et quand ne pas le faire. Mémoire vidéo, mémoire unifiée, bande passante : ce qui limite un modèle. Cartes NVIDIA et AMD, Apple Silicon. Quantification et fenêtre de contexte : calculer la mémoire nécessaire avant d’acheter.</p></li><li><p class="programme__moment">Matin</p><h3>Installer un runtime</h3><p>Ollama pour démarrer, MLX sur Apple Silicon, llama.cpp pour les réglages fins, Strata pour les modèles qui dépassent la mémoire de la carte graphique. Servir un modèle par une API locale. Atelier : installer un runtime, charger un modèle et mesurer son débit.</p></li><li><p class="programme__moment">Après-midi</p><h3>Choisir un modèle</h3><p>Les familles de modèles à poids ouverts : Qwen, Mistral, DeepSeek, Kimi, Gemma. Les trois modèles les plus performants du moment et les trois qui tiennent sur une machine de bureau : sélection mise à jour avant chaque session. Lire un classement et une licence. Atelier : départager trois modèles sur vos cas concrets, puis sur un banc d’essai maison qui va de la spécification au code.</p></li><li><p class="programme__moment">Après-midi</p><h3>Travailler en local</h3><p>Brancher un agent de code sur un modèle local : OpenCode, Kilo Code, DeepSeek Harness. Ce qu’un modèle local réussit et ce qu’il vaut mieux confier à un modèle hébergé. Atelier : faire réaliser une tâche par un agent, sans appel à un modèle hébergé. Souveraineté : où partent les données selon l’architecture retenue, ce que change l’exécution en local d’un modèle conçu à l’étranger, Cloud Act, RGPD, qualification SecNumCloud.</p></li></ol>
+</div></div>
+</section>
+<section class="rubrique conteneur" id="acquis">
+  <div class="rubrique__titre"><h2>Ce que le participant emporte</h2></div>
+  <div class="rubrique__contenu"><p>Un agent de code branché sur un modèle local, configuré de vos mains et prêt à resservir. Les résultats de trois modèles sur vos propres cas, pour choisir sur preuves. Une fiche qui indique quel matériel prévoir, pour quel modèle et à quelle vitesse, avant tout achat.</p><h3>Évaluation</h3><p>Quiz de positionnement, exercice pratique évalué selon une grille (modèle adapté à la machine, débit mesuré, agent relié au modèle), quiz de sortie.</p></div>
+</section>
+<section class="rubrique conteneur" id="modalites">
+  <div class="rubrique__titre"><h2>Modalités</h2></div>
+  <div class="rubrique__contenu"><dl class="definitions"><div><dt>Format</dt><dd>Intra-entreprise, en présentiel dans vos locaux. Formation à distance possible, uniquement sur devis.</dd></div><div><dt>Zones</dt><dd>Normandie, Bretagne, Nord et Paris. Autres régions à étudier ensemble.</dd></div><div><dt>Méthode</dt><dd>60 à 70 % de travaux pratiques, des apports courts.</dd></div><div><dt>Évaluation</dt><dd>Positionnement en entrée, exercice pratique en fin de module, questionnaire de satisfaction.</dd></div><div><dt>Validation</dt><dd>Attestation de fin de formation. Formation non certifiante.</dd></div><div><dt>Accès</dt><dd>Sur demande, après un appel de cadrage. Délai : 4 semaines.</dd></div><div><dt>Déplacement</dt><dd>Aucuns frais à Caen, facturés en sus au-delà.</dd></div><div><dt>Financement</dt><dd>Certification Qualiopi visée. Tant qu’elle n’est pas délivrée, nos formations ne sont pas finançables par les OPCO.</dd></div><div><dt>Accessibilité</dt><dd>Adaptations étudiées au cas par cas pour les personnes en situation de handicap.</dd></div></dl></div>
+</section>
+<section class="rubrique conteneur" id="autres">
+  <div class="rubrique__titre"><h2>Les autres formations</h2></div>
+  <div class="rubrique__contenu"><ul class="liens"><li><a href="/mbxit-site/formations/fondamentaux-assistant-ia.html">Fondamentaux : bien utiliser un assistant IA</a></li><li><a href="/mbxit-site/formations/ia-agentique.html">IA agentique : déléguer des travaux lourds</a></li><li><a href="/mbxit-site/formations/vibe-coding.html">Vibe coding : créer et déployer son application sans être développeur</a></li><li><a href="/mbxit-site/formations/rag.html">RAG : interroger la connaissance de l’entreprise</a></li><li><a href="/mbxit-site/formations/ecosysteme-securite-harnais.html">Écosystème, sécurité et harnais maison</a></li></ul></div>
+</section>
+</article>
+<section class="appel">
+  <div class="conteneur appel__ligne">
+    <div>
+      <h2>Adapter cette formation à votre équipe</h2>
+      <p>Un appel de cadrage de 30 minutes, par téléphone, WhatsApp ou Teams, afin de déterminer la formation la plus appropriée à vos besoins.</p>
+    </div>
+    <p><a class="bouton" href="/mbxit-site/contact.html">Réserver un appel de cadrage</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied">
+  <div class="conteneur"><div class="pied__cadre">
+  <div class="pied__grille">
+    <div>
+      <p class="pied__titre">Mickaël Boixiere</p>
+      <p>Développeur et formateur, basé à Caen.</p>
+      <p><a href="mailto:formation@mbxit.fr">formation@mbxit.fr</a><br>
+      <a href="tel:+33638881045">06 38 88 10 45</a></p>
+    </div>
+    <div>
+      <p class="pied__titre">Zones d’intervention</p>
+      <ul><li><a href="/mbxit-site/formation-ia-normandie.html">Formation IA en Normandie</a></li><li><a href="/mbxit-site/formation-ia-bretagne.html">Formation IA en Bretagne</a></li><li><a href="/mbxit-site/formation-ia-paris.html">Formation IA à Paris</a></li></ul>
+    </div>
+    <div>
+      <p class="pied__titre">Informations</p>
+      <ul>
+        <li><a href="/mbxit-site/formations/">Toutes les formations</a></li>
+        <li><a href="/mbxit-site/contact.html">Contact et rendez-vous</a></li>
+        <li><a href="/mbxit-site/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/mbxit-site/confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="pied__bas">
+    <p>Certification Qualiopi visée. Tant qu’elle n’est pas délivrée, nos formations ne sont pas finançables par les OPCO.</p>
+    <p>Mickaël Boixiere, entrepreneur individuel (EI), SIRET 923 773 857 00027</p>
+  </div>
+  </div></div>
+</footer>
+</body>
+</html>
