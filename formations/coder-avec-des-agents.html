@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formation agents de code pour développeurs : Claude Code, Codex</title>
+<meta name="description" content="Deux jours pour cadrer un agent de code, relire ce qu’il produit et bloquer ses erreurs en intégration continue. Pour équipes de développement, en intra.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://mbxit.fr/formations/coder-avec-des-agents.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Mickaël Boixiere, MBXIT">
+<meta property="og:title" content="Formation agents de code pour développeurs : Claude Code, Codex">
+<meta property="og:description" content="Deux jours pour cadrer un agent de code, relire ce qu’il produit et bloquer ses erreurs en intégration continue. Pour équipes de développement, en intra.">
+<meta property="og:url" content="https://mbxit.fr/formations/coder-avec-des-agents.html">
+<meta property="og:image" content="https://mbxit.fr/assets/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mickaël Boixiere, formations IA en entreprise">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f1f4f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#28353b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/mbxit-site/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/mbxit-site/assets/icone-180.png">
+<link rel="preload" href="/mbxit-site/assets/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/mbxit-site/assets/fonts/sofia-sans-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/mbxit-site/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Coder avec des agents : produire, vérifier, garder la main", "description": "Deux jours pour cadrer un agent de code, relire ce qu'il produit et bloquer ses erreurs en intégration continue. Pour équipes de développement, en intra.", "url": "https://mbxit.fr/formations/coder-avec-des-agents.html", "inLanguage": "fr", "provider": {"@type": "ProfessionalService", "@id": "https://mbxit.fr/#prestataire", "name": "Mickaël Boixiere, MBXIT", "url": "https://mbxit.fr/"}, "teaches": ["Décrire ce que fait un agent de code dans un dépôt, et en déduire ses limites.", "Configurer un agent pour un projet : consignes, permissions, skills.", "Conduire une évolution par petits pas, à partir d'un plan et de critères de fin exécutables.", "Faire produire des tests qui détectent une erreur.", "Repérer les fautes typiques dans le code produit par un agent.", "Bloquer ces fautes par des contrôles automatiques en intégration continue.", "Rédiger les règles d'usage des agents de son équipe et en suivre le coût."], "offers": {"@type": "Offer", "category": "Intra-entreprise", "price": 1200, "priceCurrency": "EUR"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Onsite", "courseWorkload": "PT14H"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://mbxit.fr/"}, {"@type": "ListItem", "position": 2, "name": "Formations", "item": "https://mbxit.fr/formations/"}, {"@type": "ListItem", "position": 3, "name": "Coder avec des agents", "item": "https://mbxit.fr/formations/coder-avec-des-agents.html"}]}</script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="marque" href="/mbxit-site/">
+      <img class="marque__logo" src="/mbxit-site/assets/logo.svg" alt="MBXIT" width="153" height="36">
+      <span class="marque__nom">Mickaël Boixiere</span>
+    </a>
+    <nav class="entete__menu" aria-label="Navigation principale">
+      <ul class="menu"><li><a href="/mbxit-site/formations/" aria-current="page">Formations</a></li><li><a href="/mbxit-site/#tarifs">Tarifs</a></li><li><a href="/mbxit-site/a-propos.html">À propos</a></li></ul>
+    </nav>
+    <a class="bouton bouton--compact entete__appel" href="/mbxit-site/contact.html">Réserver un appel</a>
+  </div>
+</header>
+<main id="contenu">
+<article>
+<div class="conteneur page">
+  <nav class="fil-ariane" aria-label="Fil d’Ariane"><ol><li><a href="/mbxit-site/">Accueil</a></li><li><a href="/mbxit-site/formations/">Formations</a></li><li aria-current="page">Coder avec des agents</li></ol></nav>
+  <h1>Coder avec des agents : produire, vérifier, garder la main</h1>
+  <p class="chapeau">Un agent écrit vite du code qui compile. Reste à savoir s’il est juste. En deux jours, votre équipe apprend à cadrer un agent, à relire ce qu’il produit et à bloquer ses erreurs avant la fusion.</p>
+  <figure class="planche">
+  <div class="planche__dessin planche__paysage"><svg class="schema" viewBox="0 0 1000 190" role="img" aria-labelledby="schema-formation-titre schema-formation-description" xmlns="http://www.w3.org/2000/svg"><title id="schema-formation-titre">Du plan à la fusion, avec un agent de code</title><desc id="schema-formation-description">Vous donnez les consignes et validez un plan. L’agent avance par petits pas, code et tests ensemble. Des contrôles automatiques rejettent les fautes, et l’agent corrige. Vous relisez avant la fusion.</desc><g class="noeud noeud--acteur" style="--rang:0"><rect class="forme" x="10" y="20" width="150" height="72" rx="36"/><text class="noeud__texte" x="85" y="51.5" text-anchor="middle">Vos consignes</text><text class="noeud__texte" x="85" y="70.5" text-anchor="middle">et un plan</text></g><g class="noeud noeud--bloc" style="--rang:1"><rect class="forme" x="200" y="20" width="140" height="72"/><text class="noeud__texte" x="270" y="61" text-anchor="middle">Agent de code</text></g><g class="noeud noeud--bloc" style="--rang:2"><rect class="forme" x="380" y="20" width="150" height="72"/><text class="noeud__texte" x="455" y="51.5" text-anchor="middle">Un petit pas</text><text class="noeud__texte" x="455" y="70.5" text-anchor="middle">code et tests</text></g><g class="noeud noeud--bloc" style="--rang:3"><rect class="forme" x="570" y="20" width="160" height="72"/><text class="noeud__texte" x="650" y="51.5" text-anchor="middle">Contrôles</text><text class="noeud__texte" x="650" y="70.5" text-anchor="middle">automatiques</text></g><g class="noeud noeud--acteur" style="--rang:4"><rect class="forme" x="770" y="20" width="120" height="72" rx="36"/><text class="noeud__texte" x="830" y="61" text-anchor="middle">Relecture</text></g><g class="noeud noeud--bloc" style="--rang:5"><rect class="forme" x="930" y="20" width="66" height="72"/><text class="noeud__texte" x="963" y="61" text-anchor="middle">Fusion</text></g><g class="lien" style="--rang:6"><path class="lien__trait" d="M160,56 L200,56" pathLength="1"/><polygon class="lien__pointe" points="200,56 191,51.5 191,60.5"/></g><g class="lien" style="--rang:7"><path class="lien__trait" d="M340,56 L380,56" pathLength="1"/><polygon class="lien__pointe" points="380,56 371,51.5 371,60.5"/></g><g class="lien" style="--rang:8"><path class="lien__trait" d="M530,56 L570,56" pathLength="1"/><polygon class="lien__pointe" points="570,56 561,51.5 561,60.5"/></g><g class="lien" style="--rang:9"><path class="lien__trait" d="M650,92 L650,138 L270,138 L270,92" pathLength="1"/><polygon class="lien__pointe" points="270,92 265.5,101 274.5,101"/><text class="lien__etiquette" x="460" y="130" text-anchor="middle">corriger tant qu’un contrôle échoue</text></g><g class="lien" style="--rang:10"><path class="lien__trait" d="M730,56 L770,56" pathLength="1"/><polygon class="lien__pointe" points="770,56 761,51.5 761,60.5"/></g><g class="lien" style="--rang:11"><path class="lien__trait" d="M890,56 L930,56" pathLength="1"/><polygon class="lien__pointe" points="930,56 921,51.5 921,60.5"/></g></svg></div>
+  <div class="planche__dessin planche__portrait"><ol class="schema-liste"><li class="schema-liste__etape schema-liste__etape--acteur">Vos consignes<span>et un plan</span></li><li class="schema-liste__etape schema-liste__etape--bloc">Agent de code</li><li class="schema-liste__etape schema-liste__etape--bloc">Un petit pas<span>code et tests</span></li><li class="schema-liste__etape schema-liste__etape--bloc">Contrôles<span>automatiques</span></li><li class="schema-liste__etape schema-liste__etape--acteur">Relecture</li><li class="schema-liste__etape schema-liste__etape--bloc">Fusion</li></ol></div>
+  <figcaption class="planche__legende">Vous donnez les consignes et validez un plan. L’agent avance par petits pas, code et tests ensemble. Des contrôles automatiques rejettent les fautes, et l’agent corrige. Vous relisez avant la fusion.</figcaption>
+</figure>
+<div class="cartouche">
+  <dl class="cartouche__fiche"><div><dt>Public</dt><dd>Développeurs, tech leads, architectes</dd></div><div><dt>Prérequis</dt><dd>Pratique régulière d’un langage, de Git et des tests automatisés</dd></div><div><dt>Durée</dt><dd>2 jours (14 h)</dd></div><div><dt>Effectif</dt><dd>3 à 8 participants</dd></div><div><dt>Outils</dt><dd>Claude Code, Codex, OpenCode ou l’agent déjà en place, choisi lors du cadrage</dd></div></dl>
+  <div class="cartouche__prix">
+    <p class="cartouche__montant">1 200 € HT</p>
+    <p>par participant, pour les 2 jours</p>
+    <p>Plafonné à <strong>4 000 € HT</strong> par groupe : c’est le prix à partir de quatre participants. Trois participants facturés au minimum, soit 3 600 € HT.</p>
+    <p class="cartouche__note">TVA de 20 % en sus. Frais de déplacement en sus au-delà de Caen.</p>
+    <p><a class="bouton" href="/mbxit-site/contact.html?formation=coder-avec-des-agents">Demander un devis</a></p>
+  </div>
+</div>
+</div>
+<section class="rubrique conteneur" id="objectifs">
+  <div class="rubrique__titre"><h2>Objectifs pédagogiques</h2><p>À l’issue de la formation, le participant est capable de :</p></div>
+  <div class="rubrique__contenu"><ol class="objectifs"><li>Décrire ce que fait un agent de code dans un dépôt, et en déduire ses limites.</li><li>Configurer un agent pour un projet : consignes, permissions, skills.</li><li>Conduire une évolution par petits pas, à partir d’un plan et de critères de fin exécutables.</li><li>Faire produire des tests qui détectent une erreur.</li><li>Repérer les fautes typiques dans le code produit par un agent.</li><li>Bloquer ces fautes par des contrôles automatiques en intégration continue.</li><li>Rédiger les règles d’usage des agents de son équipe et en suivre le coût.</li></ol></div>
+</section>
+<section class="rubrique conteneur" id="programme">
+  <div class="rubrique__titre"><h2>Programme</h2></div>
+  <div class="rubrique__contenu"><div class="programme" style="--colonnes:4">
+  <p class="cote"><span>2 jours, 14 heures, dont 60 à 70 % de pratique</span></p>
+  <ol class="programme__etapes"><li><p class="programme__moment">Jour 1 matin</p><h3>Cadrer</h3><p>Ce que fait un agent de code dans un dépôt : lire, modifier, exécuter, recommencer. Écrire les consignes du projet : conventions, commandes, limites (CLAUDE.md, AGENTS.md). Régler les permissions et le bac à sable. Demander un plan avant le code, puis avancer par petits pas. Atelier : préparer un dépôt pour un agent.</p></li><li><p class="programme__moment">Jour 1 après-midi</p><h3>Produire</h3><p>Décrire une évolution : contexte, contraintes, critères de fin exécutables. Faire écrire les tests avec le code, et vérifier qu’ils échouent quand il le faut. Garder le contexte utile au fil d’une longue tâche. Créer un skill pour une procédure répétée de l’équipe. Atelier : mener une évolution complète sur un dépôt fourni, avec ses tests.</p></li><li><p class="programme__moment">Jour 2 matin</p><h3>Vérifier</h3><p>Pourquoi une construction réussie ne prouve pas qu’un correctif est juste. Relire le code d’un agent : tests neutralisés, erreurs avalées, changements hors du périmètre, dépendances inventées. Atelier : trouver les fautes dans des correctifs piégés. Bloquer ces fautes en intégration continue : tests, analyse statique, règles de fusion. Atelier : ajouter ces contrôles à un pipeline.</p></li><li><p class="programme__moment">Jour 2 après-midi</p><h3>Appliquer à votre code</h3><p>Choisir ce qu’on confie à un agent et ce qu’on garde. Atelier : avancer sur une tâche de votre dépôt, ou du dépôt fourni si l’accès n’est pas possible. Suivre l’usage, les tokens et le coût. Rédiger les règles de l’équipe : ce qui est autorisé, ce qui est relu, et par qui.</p></li></ol>
+</div></div>
+</section>
+<section class="rubrique conteneur" id="acquis">
+  <div class="rubrique__titre"><h2>Ce que le participant emporte</h2></div>
+  <div class="rubrique__contenu"><p>Un dépôt configuré pour un agent, une grille de relecture, des contrôles branchés sur un pipeline et les règles de l’équipe.</p><h3>Évaluation</h3><p>Quiz de positionnement, projet évalué selon une grille (évolution livrée avec ses tests, fautes trouvées dans les correctifs piégés, contrôles en place), quiz de sortie.</p></div>
+</section>
+<section class="rubrique conteneur" id="modalites">
+  <div class="rubrique__titre"><h2>Modalités</h2></div>
+  <div class="rubrique__contenu"><dl class="definitions"><div><dt>Format</dt><dd>Intra-entreprise, en présentiel dans vos locaux. Formation à distance possible, uniquement sur devis.</dd></div><div><dt>Zones</dt><dd>Normandie, Bretagne, Nord et Paris. Autres régions à étudier ensemble.</dd></div><div><dt>Méthode</dt><dd>60 à 70 % de travaux pratiques, des apports courts.</dd></div><div><dt>Évaluation</dt><dd>Positionnement en entrée, exercice pratique en fin de module, questionnaire de satisfaction.</dd></div><div><dt>Validation</dt><dd>Attestation de fin de formation. Formation non certifiante.</dd></div><div><dt>Accès</dt><dd>Sur demande, après un appel de cadrage. Délai : 4 semaines.</dd></div><div><dt>Déplacement</dt><dd>Aucuns frais à Caen, facturés en sus au-delà.</dd></div><div><dt>Financement</dt><dd>Certification Qualiopi visée. Tant qu’elle n’est pas délivrée, nos formations ne sont pas finançables par les OPCO.</dd></div><div><dt>Accessibilité</dt><dd>Adaptations étudiées au cas par cas pour les personnes en situation de handicap.</dd></div></dl></div>
+</section>
+<section class="rubrique conteneur" id="autres">
+  <div class="rubrique__titre"><h2>Les autres formations</h2></div>
+  <div class="rubrique__contenu"><ul class="liens"><li><a href="/mbxit-site/formations/backend-java-kotlin-agent.html">Faire évoluer un backend Java, Kotlin ou Spring avec un agent, sans régression</a></li><li><a href="/mbxit-site/formations/rag.html">RAG : interroger la connaissance de l’entreprise</a></li><li><a href="/mbxit-site/formations/securite-evaluation-agents.html">Sécuriser et évaluer ses agents</a></li><li><a href="/mbxit-site/formations/fondamentaux-assistant-ia.html">Fondamentaux : bien utiliser un assistant IA</a></li><li><a href="/mbxit-site/formations/ia-agentique.html">IA agentique : déléguer des travaux lourds</a></li><li><a href="/mbxit-site/formations/vibe-coding.html">Vibe coding : créer et déployer son application sans être développeur</a></li></ul></div>
+</section>
+</article>
+<section class="appel">
+  <div class="conteneur appel__ligne">
+    <div>
+      <h2>Adapter cette formation à votre équipe</h2>
+      <p>Un appel de cadrage de 30 minutes, par téléphone, WhatsApp ou Teams, afin de déterminer la formation la plus appropriée à vos besoins.</p>
+    </div>
+    <p><a class="bouton" href="/mbxit-site/contact.html">Réserver un appel de cadrage</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied">
+  <div class="conteneur"><div class="pied__cadre">
+  <div class="pied__grille">
+    <div>
+      <p class="pied__titre">Mickaël Boixiere</p>
+      <p>Développeur et formateur, basé à Caen.</p>
+      <p><a href="mailto:formation@mbxit.fr">formation@mbxit.fr</a><br>
+      <a href="tel:+33638881045">06 38 88 10 45</a></p>
+    </div>
+    <div>
+      <p class="pied__titre">Zones d’intervention</p>
+      <ul><li><a href="/mbxit-site/formation-ia-normandie.html">Formation IA en Normandie</a></li><li><a href="/mbxit-site/formation-ia-bretagne.html">Formation IA en Bretagne</a></li><li><a href="/mbxit-site/formation-ia-paris.html">Formation IA à Paris</a></li></ul>
+    </div>
+    <div>
+      <p class="pied__titre">Informations</p>
+      <ul>
+        <li><a href="/mbxit-site/formations/">Toutes les formations</a></li>
+        <li><a href="/mbxit-site/contact.html">Contact et rendez-vous</a></li>
+        <li><a href="/mbxit-site/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/mbxit-site/confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="pied__bas">
+    <p>Certification Qualiopi visée. Tant qu’elle n’est pas délivrée, nos formations ne sont pas finançables par les OPCO.</p>
+    <p>Mickaël Boixiere, entrepreneur individuel (EI), SIRET 923 773 857 00027</p>
+  </div>
+  </div></div>
+</footer>
+</body>
+</html>
